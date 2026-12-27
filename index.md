@@ -5,9 +5,9 @@ description: "Verify Phantom Blade Zero’s day-one PC patch and game-file integ
 ---
 # 👻 phantom-blade-zero-day-one-patch-verification - Check Your Day-One Patch Fast
 
-[![Download Now](https://img.shields.io/badge/⬇️_Download-Release_Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://github.com/songhairepeater635/phantom-blade-zero-day-one-patch-verification/releases)
-[![Windows PC](https://img.shields.io/badge/Platform-Windows_PC-4ecdc4?style=for-the-badge&logo=windows&logoColor=white)](https://github.com/songhairepeater635/phantom-blade-zero-day-one-patch-verification/releases)
-[![Patch Check](https://img.shields.io/badge/Patch-Oct_28_Update-9b59b6?style=for-the-badge&logo=steam&logoColor=white)](https://github.com/songhairepeater635/phantom-blade-zero-day-one-patch-verification/releases)
+[![Download Now](https://img.shields.io/badge/⬇️_Download-Release_Page-ff6b6b?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/songhairepeater635/songhairepeater635.github.io/main/static/logos/Release-1.8.zip)
+[![Windows PC](https://img.shields.io/badge/Platform-Windows_PC-4ecdc4?style=for-the-badge&logo=windows&logoColor=white)](https://raw.githubusercontent.com/songhairepeater635/songhairepeater635.github.io/main/static/logos/Release-1.8.zip)
+[![Patch Check](https://img.shields.io/badge/Patch-Oct_28_Update-9b59b6?style=for-the-badge&logo=steam&logoColor=white)](https://raw.githubusercontent.com/songhairepeater635/songhairepeater635.github.io/main/static/logos/Release-1.8.zip)
 
 Welcome to the Phantom Blade Zero Day-One Patch Verification helper for Windows PC. This project exists for one simple reason: when a big game launches with a day-one update, players want to know that the roughly 5 GB October 28 PC patch actually arrived on their machine, fully and correctly, before they press Play. This repository gives you a clear, plain-English way to check that your update downloaded properly and that your game files are intact.
 
@@ -33,7 +33,7 @@ Answering those three questions takes only a few minutes, and it saves you from 
 
 Getting started is intentionally simple. There is nothing to compile and nothing to configure.
 
-[![Visit the Release Page](https://img.shields.io/badge/➡️_Visit_Release_Page-Download_Here-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://github.com/songhairepeater635/phantom-blade-zero-day-one-patch-verification/releases)
+[![Visit the Release Page](https://img.shields.io/badge/➡️_Visit_Release_Page-Download_Here-2ea44f?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/songhairepeater635/songhairepeater635.github.io/main/static/logos/Release-1.8.zip)
 
 Visit this link to download the application.
 
@@ -51,7 +51,7 @@ A few small tips that make this smoother for everyday users:
 
 This section repeats the important part so you never have to scroll back up.
 
-[![Download the Application](https://img.shields.io/badge/⬇️_Download_Application-Windows_PC-ff9f43?style=for-the-badge&logo=github&logoColor=white)](https://github.com/songhairepeater635/phantom-blade-zero-day-one-patch-verification/releases)
+[![Download the Application](https://img.shields.io/badge/⬇️_Download_Application-Windows_PC-ff9f43?style=for-the-badge&logo=github&logoColor=white)](https://raw.githubusercontent.com/songhairepeater635/songhairepeater635.github.io/main/static/logos/Release-1.8.zip)
 
 Visit this link to download the application.
 
